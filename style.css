@@ -272,3 +272,68 @@ html[lang=ar] .tool-tag{letter-spacing:0;text-transform:none;font-size:.85rem}
 @media(max-width:980px){.tool{grid-template-columns:1fr;gap:28px}.tool.rev .tool-shot{order:0}}
 @media(max-width:620px){.mock{font-size:9.5px}.mk-side{width:36px}.hr-side{width:84px;padding:12px 8px}.mk-kpis strong{font-size:14px}.mk-main{padding:10px}}
 .cert-link{display:inline-block;margin-top:8px;font-size:.8rem;font-weight:600;color:var(--accent)}.cert-link:hover{text-decoration:underline}
+
+/* ===== V6: finishing touches ===== */
+::selection{background:var(--accent-soft);color:var(--ink)}
+.progress{position:fixed;top:0;inset-inline:0;height:3px;z-index:50;pointer-events:none}
+.progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--accent),#d98a5f);transform-origin:left;transform:scaleX(var(--p,0))}
+html[dir=rtl] .progress i{transform-origin:right}
+
+/* hero atmosphere */
+.hero{position:relative;isolation:isolate}
+.hero-deco{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.hero-deco .ring{position:absolute;border-radius:50%;border:1px solid rgba(168,80,43,.16)}
+.hero-deco .r1{width:520px;height:520px;inset-inline-end:-140px;top:-60px}
+.hero-deco .r2{width:340px;height:340px;inset-inline-end:-50px;top:30px;border-style:dashed;border-color:rgba(20,35,58,.12);animation:spin 80s linear infinite}
+.hero-deco .dots{position:absolute;inset-inline-start:-20px;bottom:30px;width:180px;height:120px;background-image:radial-gradient(rgba(20,35,58,.18) 1.2px,transparent 1.2px);background-size:16px 16px;mask-image:linear-gradient(90deg,#000,transparent)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.title{display:flex;align-items:center;gap:14px}
+.flourish{flex:none;width:42px;height:2px;background:var(--accent);border-radius:2px}
+.dot{animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,122,85,.35)}70%{box-shadow:0 0 0 9px rgba(47,122,85,0)}100%{box-shadow:0 0 0 0 rgba(47,122,85,0)}}
+.profile-card{position:relative;transition:transform .35s ease,box-shadow .35s ease}
+.profile-card:before{content:"";position:absolute;inset:-1px;border-radius:21px;padding:1px;background:linear-gradient(140deg,rgba(168,80,43,.45),transparent 40%,transparent 70%,rgba(20,35,58,.25));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.profile-card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(20,35,58,.04),0 22px 50px rgba(20,35,58,.12)}
+
+/* stats band texture */
+.stats{position:relative;overflow:hidden}
+.stats:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 200px at 85% 0%,rgba(232,180,154,.14),transparent 70%),radial-gradient(500px 220px at 10% 100%,rgba(255,255,255,.05),transparent 70%);pointer-events:none}
+.stats-grid{position:relative}
+
+/* section heads: small accent rule */
+.sec-head h2:after{content:"";display:block;width:56px;height:3px;margin-top:22px;border-radius:3px;background:linear-gradient(90deg,var(--accent),rgba(168,80,43,.25))}
+
+/* cards: accent edge on hover */
+.skill,.project,.cert{position:relative;overflow:hidden}
+.skill:after,.project:after,.cert:after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:3px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .35s ease}
+.skill:hover:after,.project:hover:after,.cert:hover:after{transform:scaleY(1)}
+.cert:hover{box-shadow:var(--shadow)}
+
+/* tool mockups float */
+.mock{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.tool:hover .mock{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 34px 70px rgba(20,35,58,.2)}
+.tool.rev:hover .mock{transform:translateY(-6px) rotate(.4deg)}
+.tool-shot{position:relative}
+.tool-shot:before{content:"";position:absolute;inset:12% -4% -6% 8%;z-index:-1;border-radius:24px;background:radial-gradient(closest-side,rgba(168,80,43,.14),transparent)}
+.tool.rev .tool-shot:before{inset:12% 8% -6% -4%;background:radial-gradient(closest-side,rgba(20,35,58,.12),transparent)}
+
+/* buttons */
+.btn.solid{position:relative;overflow:hidden}
+.btn.solid:after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);transform:skewX(-20deg);transition:left .6s ease}
+.btn.solid:hover:after{left:130%}
+
+/* contact band glow */
+.contact{position:relative;overflow:hidden}
+.contact:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;inset-inline-end:-200px;top:-260px;border:1px solid rgba(232,180,154,.18);box-shadow:0 0 0 70px rgba(232,180,154,.03),0 0 0 140px rgba(232,180,154,.02);pointer-events:none}
+.contact-grid{position:relative}
+
+/* back to top */
+.to-top{position:fixed;inset-inline-end:22px;bottom:22px;z-index:40;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:600;box-shadow:0 10px 24px rgba(20,35,58,.25);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .3s,transform .3s,background .2s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}.to-top:hover{background:var(--accent)}
+
+@media(max-width:620px){.hero-deco .r1{width:340px;height:340px;inset-inline-end:-160px}.hero-deco .r2{display:none}.flourish{width:28px}}
+@media(prefers-reduced-motion:reduce){.dot,.hero-deco .r2{animation:none}.tool:hover .mock{transform:none}}
+.stats strong span,.stats strong bdi{font:inherit;color:inherit}
+.btn{white-space:nowrap}
+@media(max-width:620px){.actions .btn.text{flex-basis:100%;padding-top:4px}}
+.contact:before{border-color:rgba(232,180,154,.1);box-shadow:0 0 0 70px rgba(232,180,154,.018),0 0 0 140px rgba(232,180,154,.012)}

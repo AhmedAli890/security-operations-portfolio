@@ -56,3 +56,32 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }, { threshold: 0.1 });
   targets.forEach(el => { el.classList.add('reveal'); ro.observe(el); });
 }
+
+// ---- Scroll progress + back-to-top ----
+const bar = document.querySelector('.progress i');
+const toTop = document.querySelector('.to-top');
+const onProgress = () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  const p = h > 0 ? Math.min(1, scrollY / h) : 0;
+  if (bar) bar.style.setProperty('--p', p.toFixed(4));
+  if (toTop) toTop.classList.toggle('show', scrollY > innerHeight * 0.8);
+};
+onProgress(); addEventListener('scroll', onProgress, { passive: true });
+
+// ---- Count-up numbers (stats band) ----
+const counters = document.querySelectorAll('[data-count]');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const co = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target, end = +el.dataset.count, t0 = performance.now(), dur = 1100;
+      const tick = now => {
+        const k = Math.min(1, (now - t0) / dur), eased = 1 - Math.pow(1 - k, 3);
+        el.textContent = Math.round(end * eased);
+        if (k < 1) requestAnimationFrame(tick);
+      };
+      el.textContent = '0'; requestAnimationFrame(tick); co.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(c => co.observe(c));
+}
