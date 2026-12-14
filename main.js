@@ -50,7 +50,7 @@ if (toggle && menu) {
 
 // ---- Reveal on scroll ----
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const targets = document.querySelectorAll('.sec-head, .about-grid > *, .lead-panel, .role, .skill, .cert-feature, .cert, .case, .project');
+  const targets = document.querySelectorAll('.sec-head, .about-grid > *, .lead-panel, .role, .skill, .cert-feature, .cert, .case, .project, .principle, .proof-card, .edu-list li');
   const ro = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
   }, { threshold: 0.1 });

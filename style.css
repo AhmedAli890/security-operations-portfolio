@@ -508,3 +508,47 @@ html[dir=rtl] .sec-head.reveal h2:after{transform-origin:right}
 }
 @media(max-width:620px){.brand .logo-mark{width:32px;height:32px}.ticker{padding:12px 0}.ticker li{font-size:.88rem;padding:0 16px}.ticker li:after{margin-inline-start:32px}.rotator{font-size:.9rem}}
 html,body{overflow-x:clip}
+
+/* ===== V9: brand story ===== */
+.tagline{margin:-14px 0 30px;font:italic 400 1.12rem/1.5 var(--serif);color:var(--ink-2);padding-inline-start:16px;border-inline-start:3px solid;border-image:linear-gradient(180deg,var(--accent),var(--teal)) 1}
+html[lang=ar] .tagline{font-style:normal;font-weight:500}
+.approach .sec-head{margin-bottom:44px}
+.principles{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.principle{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:10px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.principle:before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2),var(--teal-l));transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+html[dir=rtl] .principle:before{transform-origin:right}
+.principle.in:before,.principle:hover:before{transform:scaleX(1)}
+@media(hover:hover){.principle:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e7c3ab}}
+.pnum{font:400 2.2rem/1 "Fraunces",Georgia,serif;background:linear-gradient(120deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.principle h3{font-size:1.22rem;line-height:1.25}
+.principle p{margin:0;color:var(--muted);font-size:.92rem}
+.principle .inpractice{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-2)}
+.inpractice b{color:var(--teal);font-weight:600}
+.proof{margin-top:44px}
+.proof-title{margin:0 0 14px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+html[lang=ar] .proof-title{letter-spacing:0;font-size:.9rem}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);border-radius:18px;overflow:hidden;background:linear-gradient(120deg,#0b1728,var(--navy) 50%,#142a47)}
+.proof-card{position:relative;display:flex;flex-direction:column;gap:8px;padding:26px 24px;color:#c8d3e1;font-size:.88rem;border-inline-start:1px solid rgba(255,255,255,.08);transition:background .25s}
+.proof-card:first-child{border-inline-start:0}
+.proof-card strong{font:400 2.4rem/1 "Fraunces",Georgia,serif;color:#fff}
+.proof-card i{position:absolute;inset-inline-end:20px;top:24px;font-style:normal;color:var(--accent-light);opacity:0;transform:translateX(-6px);transition:opacity .25s,transform .25s}
+html[dir=rtl] .proof-card i{transform:translateX(6px) scaleX(-1)}
+.proof-card:hover{background:rgba(255,255,255,.04)}.proof-card:hover i{opacity:1;transform:none}
+html[dir=rtl] .proof-card:hover i{transform:scaleX(-1)}
+/* education */
+.edu-block{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.edu-h{font-size:1.35rem;margin-bottom:16px}
+.edu-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.edu-list li{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.edu-list li.now{border-color:rgba(19,137,139,.35);background:linear-gradient(160deg,var(--teal-soft),var(--surface) 65%)}
+.edu-when{font-size:.75rem;font-weight:600;letter-spacing:.06em;color:var(--accent)}
+.edu-list li.now .edu-when{color:var(--teal)}
+.edu-list strong{font:500 1.08rem var(--serif);color:var(--ink)}
+html[lang=ar] .edu-list strong{font-weight:600}
+.edu-org{font-size:.86rem;color:var(--muted)}
+.edu-lang{margin:16px 0 0;font-size:.9rem;color:var(--muted)}.edu-lang b{color:var(--ink)}
+.foot-tag{font-style:italic;font-family:var(--serif)}
+html[lang=ar] .foot-tag{font-style:normal}
+@media(max-width:980px){.principles,.proof-grid{grid-template-columns:repeat(2,1fr)}.proof-card:nth-child(3){border-inline-start:0}.proof-card:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}.edu-list{grid-template-columns:1fr}}
+@media(max-width:620px){.principles{grid-template-columns:1fr}.tagline{font-size:1rem;margin:-10px 0 24px}.proof-card{padding:20px 16px}.proof-card strong{font-size:2rem}}
+.plain .lead-panel{background:var(--surface)}.band .tool{border-top-color:var(--line)}

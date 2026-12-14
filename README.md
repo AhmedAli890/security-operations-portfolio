@@ -11,6 +11,15 @@ Responsive executive portfolio focused on operations leadership, cybersecurity, 
 - Updated project presentation
 - Current CV included as `Ahmed_Ali_CV.pdf`
 
+## Version 9 — Personal brand
+- Brand line: “Operations that never sleep — secured, measured, built to last.” (hero, footer, CV, LinkedIn banner)
+- New “How I Lead” section (4 principles, each tied to real practice) + “Proof, not promises” strip
+- Education block with the Information Security Diploma — Mansoura University (2026–2027, in progress)
+- Branded CV (logo, palette, tagline)
+
+## Version 8 — Logo & motion
+- Shield monogram logo (SVG, animated draw-in), copper/teal palette, playful motion, OG image & favicons
+
 ## Version 5 — Career focus
 - New "Tools I Built" section (Workforce & Shift Operations Portal, HR Management System, NetGuard) with illustrative mockups
 - New 2-page ATS-friendly CV (`Ahmed_Ali_CV.pdf`)
