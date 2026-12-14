@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,197 +8,319 @@
   <meta property="og:title" content="Ahmed Ali | Operation Center Supervisor">
   <meta property="og:description" content="Security operations leadership, incident response, networking and enterprise infrastructure.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#05080b">
+  <meta name="theme-color" content="#f7f5f0">
   <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function(){var l='en';try{var q=new URLSearchParams(location.search).get('lang');l=q||localStorage.getItem('lang')||'en'}catch(e){}
+    if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}})();
+  </script>
 </head>
 <body>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="ar">انتقل إلى المحتوى</span></a>
+
 <header class="nav">
-  <a class="brand" href="#home"><img src="logo.png" alt="Ahmed Ali logo"> AHMED ALI</a>
-  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-  <nav>
-    <a href="#about">About</a><a href="#career">Career</a><a href="#experience">Experience</a>
-    <a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a>
-    <a href="#projects">Projects</a><a href="#contact">Contact</a>
+  <a class="brand" href="#home"><img src="logo.png" alt=""><span class="en">Ahmed Ali</span><span class="ar">أحمد علي</span></a>
+  <nav id="menu">
+    <a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+    <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرة</span></a>
+    <a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a>
+    <a href="#certifications"><span class="en">Certifications</span><span class="ar">الشهادات</span></a>
+    <a href="#projects"><span class="en">Projects</span><span class="ar">المشاريع</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
   </nav>
+  <div class="nav-actions">
+    <button class="lang-toggle" type="button" aria-label="Switch language"><span class="en">عربي</span><span class="ar">EN</span></button>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
 </header>
 
-<main>
-<section id="home" class="hero">
+<main id="main">
+<!-- HERO -->
+<section id="home" class="hero wrap">
   <div class="hero-copy">
-    <div class="status"><span></span> OPEN TO LEADERSHIP & SECURITY OPPORTUNITIES</div>
-    <p class="eyebrow">OPERATIONAL LEADERSHIP • CYBER SECURITY • NETWORKING</p>
-    <h1>AHMED <span>ALI</span></h1>
-    <h2>Operation Center Supervisor</h2>
-    <p class="roles">Security Operations Leader <b>•</b> Network Security Engineer</p>
-    <p class="lead">Building secure operations, leading multidisciplinary teams, and delivering reliable enterprise services.</p>
+    <p class="status"><span class="dot"></span><span class="en">Open to leadership &amp; security opportunities</span><span class="ar">متاح لفرص القيادة والأمن السيبراني</span></p>
+    <h1><span class="en">Ahmed Ali</span><span class="ar">أحمد علي</span></h1>
+    <p class="title"><span class="en">Operation Center Supervisor</span><span class="ar">مشرف مركز العمليات</span></p>
+    <p class="roles"><span class="en">Security Operations Leader · Network Security Engineer</span><span class="ar">قائد عمليات أمنية · مهندس أمن شبكات</span></p>
+    <p class="lead"><span class="en">Building secure operations, leading multidisciplinary teams, and delivering reliable enterprise services.</span><span class="ar">أبني عمليات آمنة، وأقود فرق عمل متعددة التخصصات، وأقدّم خدمات مؤسسية يُعتمد عليها.</span></p>
     <div class="actions">
-      <a class="btn primary" href="#experience">Explore Experience</a>
-     <a class="btn ghost" href="Ahmed_Ali_CV.pdf" download>Download CV</a>
+      <a class="btn solid" href="#experience"><span class="en">View experience</span><span class="ar">استعرض الخبرة</span></a>
+      <a class="btn line" href="Ahmed_Ali_CV.pdf" download><span class="en">Download CV</span><span class="ar">تحميل السيرة الذاتية</span></a>
     </div>
   </div>
-  <div class="hero-card">
-    <div class="orb"></div>
-    <div class="terminal">
-      <div><i></i><i></i><i></i></div>
-      <p>$ whoami</p><strong>Ahmed Ali</strong>
-      <p>$ focus</p><strong>Operations + Security</strong>
-      <p>$ availability</p><strong>24 / 7 Operations</strong>
-      <p>$ latest_cert</p><strong>DEPI · Incident Response Analyst ✓</strong>
+
+  <aside class="profile-card">
+    <div class="pc-head">
+      <img src="logo.png" alt="Ahmed Ali logo">
+      <div><strong><span class="en">Ahmed Ali</span><span class="ar">أحمد علي</span></strong><small>WAVZ</small></div>
+    </div>
+    <dl>
+      <div><dt><span class="en">Current role</span><span class="ar">الدور الحالي</span></dt><dd><span class="en">Operation Center Supervisor</span><span class="ar">مشرف مركز العمليات</span></dd></div>
+      <div><dt><span class="en">Project</span><span class="ar">المشروع</span></dt><dd><span class="en">National Post Office · 24/7</span><span class="ar">البريد الوطني · 24/7</span></dd></div>
+      <div><dt><span class="en">Focus</span><span class="ar">التركيز</span></dt><dd><span class="en">Operations + Security</span><span class="ar">العمليات + الأمن</span></dd></div>
+      <div class="pc-cert"><dt><span class="en">Latest certification</span><span class="ar">أحدث شهادة</span></dt><dd>DEPI · Incident Response Analyst <b>✓</b></dd></div>
+    </dl>
+  </aside>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Key figures">
+  <div class="wrap stats-grid">
+    <div><strong><bdi dir="ltr">8+</bdi></strong><span class="en">Years of experience</span><span class="ar">سنوات خبرة</span></div>
+    <div><strong>60</strong><span class="en">Professionals under current responsibility</span><span class="ar">فرد تحت المسؤولية حاليًا</span></div>
+    <div><strong>73</strong><span class="en">Professionals managed — Citizen Card</span><span class="ar">فرد تمت إدارتهم — مشروع بطاقة المواطن</span></div>
+    <div><strong>24/7</strong><span class="en">Operational environment</span><span class="ar">بيئة تشغيل على مدار الساعة</span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section wrap">
+  <header class="sec-head">
+    <p class="kicker">01 — <span class="en">About</span><span class="ar">نبذة</span></p>
+    <h2><span class="en">Leadership backed by technical depth.</span><span class="ar">قيادة يدعمها عمق تقني.</span></h2>
+  </header>
+  <div class="about-grid">
+    <p class="big"><span class="en">Experienced operations and security professional with a background spanning network engineering, security operations, infrastructure modernization and multi-shift operational leadership.</span><span class="ar">متخصص في العمليات والأمن بخلفية تجمع بين هندسة الشبكات، وعمليات الأمن، وتحديث البنية التحتية، وقيادة العمليات متعددة الورديات.</span></p>
+    <p class="body"><span class="en">Since 2022, Ahmed has progressed through technical and operational roles at WAVZ, including Security Operations Engineer, Resident Operation Manager, and Operation Center Supervisor. His current scope focuses on project-wide workforce coordination, scheduling, attendance, KPIs, SLAs, incident coordination and operational excellence.</span><span class="ar">منذ 2022، تدرّج أحمد في أدوار تقنية وتشغيلية داخل WAVZ، منها مهندس عمليات أمنية، ثم مدير عمليات مقيم، ثم مشرف مركز العمليات. يركّز دوره الحالي على تنسيق فريق العمل على مستوى المشروع، والجداول، والحضور، ومؤشرات الأداء (KPIs)، واتفاقيات مستوى الخدمة (SLAs)، وتنسيق الحوادث، والتميّز التشغيلي.</span></p>
+  </div>
+</section>
+
+<!-- EXPERIENCE & LEADERSHIP -->
+<section id="experience" class="section band">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">02 — <span class="en">Experience &amp; Leadership</span><span class="ar">الخبرة والقيادة</span></p>
+      <h2><span class="en">From network engineering to operations leadership.</span><span class="ar">من هندسة الشبكات إلى قيادة العمليات.</span></h2>
+    </header>
+
+    <div class="exp-grid">
+      <aside class="lead-panel">
+        <h3><span class="en">People, process, performance</span><span class="ar">الأفراد، العمليات، الأداء</span></h3>
+        <div class="metrics">
+          <div><strong>60</strong><span class="en">Current professionals under project responsibility</span><span class="ar">فرد حاليًا تحت مسؤولية المشروع</span></div>
+          <div><strong>73</strong><span class="en">Professionals managed in Citizen Card project</span><span class="ar">فرد تمت إدارتهم في مشروع بطاقة المواطن</span></div>
+          <div><strong>6</strong><span class="en">Supervisors led in Citizen Card project</span><span class="ar">مشرفين تحت قيادته في مشروع بطاقة المواطن</span></div>
+          <div><strong>24/7</strong><span class="en">Multi-shift operational environment</span><span class="ar">بيئة تشغيل متعددة الورديات</span></div>
+        </div>
+        <ul class="chips">
+          <li><span class="en">Workforce Planning</span><span class="ar">تخطيط القوى العاملة</span></li>
+          <li><span class="en">Shift Management</span><span class="ar">إدارة الورديات</span></li>
+          <li><span class="en">KPI Management</span><span class="ar">إدارة مؤشرات الأداء</span></li>
+          <li><span class="en">Attendance</span><span class="ar">الحضور</span></li>
+          <li><span class="en">SLA Management</span><span class="ar">إدارة SLA</span></li>
+          <li><span class="en">Executive Reporting</span><span class="ar">التقارير التنفيذية</span></li>
+          <li><span class="en">Incident Coordination</span><span class="ar">تنسيق الحوادث</span></li>
+          <li><span class="en">Continuous Improvement</span><span class="ar">التحسين المستمر</span></li>
+        </ul>
+      </aside>
+
+      <ol class="roles-list">
+        <li class="role current">
+          <span class="when"><span class="en">Mar 2024 — Present</span><span class="ar">مارس 2024 — حتى الآن</span></span>
+          <h3><span class="en">Operation Center Supervisor</span><span class="ar">مشرف مركز العمليات</span></h3>
+          <p class="org"><span class="en">WAVZ — National Post Office Project</span><span class="ar">WAVZ — مشروع البريد الوطني</span></p>
+          <ul>
+            <li><span class="en">Lead operations across all shifts.</span><span class="ar">قيادة العمليات عبر جميع الورديات.</span></li>
+            <li><span class="en">Responsible for a 60-person project workforce.</span><span class="ar">مسؤول عن فريق عمل من 60 فردًا.</span></li>
+            <li><span class="en">Coordinate scheduling, attendance, resource allocation and performance.</span><span class="ar">تنسيق الجداول والحضور وتوزيع الموارد والأداء.</span></li>
+            <li><span class="en">Monitor KPIs, SLAs, incidents and executive reporting.</span><span class="ar">متابعة مؤشرات الأداء واتفاقيات الخدمة والحوادث والتقارير التنفيذية.</span></li>
+            <li><span class="en">Drive continuity and operational improvement.</span><span class="ar">ضمان استمرارية الخدمة والتحسين التشغيلي.</span></li>
+          </ul>
+        </li>
+        <li class="role">
+          <span class="when"><span class="en">Jul 2023 — Feb 2024</span><span class="ar">يوليو 2023 — فبراير 2024</span></span>
+          <h3><span class="en">Resident Operation Manager</span><span class="ar">مدير عمليات مقيم</span></h3>
+          <p class="org"><span class="en">WAVZ — Citizen Card Project</span><span class="ar">WAVZ — مشروع بطاقة المواطن</span></p>
+          <ul>
+            <li><span class="en">Managed 73 professionals, including 6 supervisors.</span><span class="ar">إدارة 73 فردًا، منهم 6 مشرفين.</span></li>
+            <li><span class="en">Coordinated daily operations and service delivery.</span><span class="ar">تنسيق العمليات اليومية وتقديم الخدمة.</span></li>
+            <li><span class="en">Managed workforce planning, performance and operational continuity.</span><span class="ar">إدارة تخطيط القوى العاملة والأداء واستمرارية التشغيل.</span></li>
+          </ul>
+        </li>
+        <li class="role">
+          <span class="when"><span class="en">Jun 2022 — Jul 2023</span><span class="ar">يونيو 2022 — يوليو 2023</span></span>
+          <h3><span class="en">Security Operations Engineer</span><span class="ar">مهندس عمليات أمنية</span></h3>
+          <p class="org">WAVZ</p>
+          <ul>
+            <li><span class="en">Security event monitoring and analysis.</span><span class="ar">مراقبة الأحداث الأمنية وتحليلها.</span></li>
+            <li><span class="en">Incident investigation and threat detection support.</span><span class="ar">التحقيق في الحوادث ودعم اكتشاف التهديدات.</span></li>
+            <li><span class="en">Enterprise infrastructure and security operations.</span><span class="ar">البنية التحتية المؤسسية والعمليات الأمنية.</span></li>
+          </ul>
+        </li>
+        <li class="role">
+          <span class="when"><span class="en">Jan 2021 — Jun 2022</span><span class="ar">يناير 2021 — يونيو 2022</span></span>
+          <h3><span class="en">Network &amp; Security Engineer</span><span class="ar">مهندس شبكات وأمن</span></h3>
+          <p class="org">Albargasy Group</p>
+          <ul>
+            <li><span class="en">Sophos XG, Aruba, AlienVault OSSIM and Kaspersky.</span><span class="ar">Sophos XG وAruba وAlienVault OSSIM وKaspersky.</span></li>
+            <li><span class="en">VPN connectivity and enterprise infrastructure security.</span><span class="ar">اتصالات VPN وتأمين البنية التحتية المؤسسية.</span></li>
+          </ul>
+        </li>
+        <li class="role">
+          <span class="when"><span class="en">Jul 2019 — Jan 2021</span><span class="ar">يوليو 2019 — يناير 2021</span></span>
+          <h3><span class="en">Network Engineer</span><span class="ar">مهندس شبكات</span></h3>
+          <p class="org">Albargasy Group</p>
+          <ul>
+            <li><span class="en">Cisco switching, DrayTek routing and Hyper-V environments.</span><span class="ar">سويتشات Cisco وراوترات DrayTek وبيئات Hyper-V.</span></li>
+            <li><span class="en">Enterprise LAN/WAN connectivity.</span><span class="ar">ربط شبكات LAN/WAN المؤسسية.</span></li>
+          </ul>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="stats">
-  <div><strong>8+</strong><span>Years Experience</span></div>
-  <div><strong>60</strong><span>Current Workforce Responsibility</span></div>
-  <div><strong>73</strong><span>Professionals Managed — Citizen Card</span></div>
-  <div><strong>24/7</strong><span>Operational Environment</span></div>
-</section>
-
-<section class="cap-strip">
-  <span>24/7 OPERATIONS</span><b>•</b><span>WORKFORCE LEADERSHIP</span><b>•</b><span>NETWORK SECURITY</span><b>•</b><span>INCIDENT RESPONSE</span><b>•</b><span>CLOUD SECURITY</span><b>•</b><span>ENTERPRISE INFRASTRUCTURE</span>
-</section>
-
-<section id="about" class="section">
-  <div class="section-head"><p class="eyebrow">01 / ABOUT</p><h2>Leadership backed by technical depth.</h2></div>
-  <div class="two-col">
-    <p class="big">Experienced operations and security professional with a background spanning network engineering, security operations, infrastructure modernization and multi-shift operational leadership.</p>
-    <div class="panel">
-      <p>Since 2022, Ahmed has progressed through technical and operational roles at WAVZ, including Security Operations Engineer, Resident Operation Manager, and Operation Center Supervisor. His current scope focuses on project-wide workforce coordination, scheduling, attendance, KPIs, SLAs, incident coordination and operational excellence.</p>
-    </div>
-  </div>
-</section>
-
-<section id="career" class="section dark-section">
-  <div class="section-head"><p class="eyebrow">02 / CAREER JOURNEY</p><h2>From network engineering to operations leadership.</h2></div>
-  <div class="timeline">
-    <article><span>2019 — 2021</span><h3>Network Engineer</h3><p>Albargasy Group</p></article>
-    <article><span>2021 — 2022</span><h3>Network & Security Engineer</h3><p>Albargasy Group</p></article>
-    <article><span>2022 — 2023</span><h3>Security Operations Engineer</h3><p>WAVZ</p></article>
-    <article><span>2023 — 2024</span><h3>Resident Operation Manager</h3><p>Citizen Card Project • 73 professionals • 6 supervisors</p></article>
-    <article class="current"><span>2024 — Present</span><h3>Operation Center Supervisor</h3><p>National Post Office Project • responsible for 60 professionals</p></article>
-    <article class="milestone"><span>JUN — DEC 2025 · CERTIFICATION</span><h3>Cyber Security Incident Response Analyst</h3><p>Digital Egypt Pioneers Program (DEPI) · MCIT Egypt</p></article>
-  </div>
-</section>
-
-<section id="experience" class="section">
-  <div class="section-head"><p class="eyebrow">03 / EXPERIENCE</p><h2>Enterprise operations, end to end.</h2></div>
-  <div class="cards">
-    <article class="card featured"><span>MAR 2024 — PRESENT</span><h3>Operation Center Supervisor</h3><h4>WAVZ — National Post Office Project</h4><ul><li>Lead operations across all shifts.</li><li>Responsible for a 60-person project workforce.</li><li>Coordinate scheduling, attendance, resource allocation and performance.</li><li>Monitor KPIs, SLAs, incidents and executive reporting.</li><li>Drive continuity and operational improvement.</li></ul></article>
-    <article class="card"><span>JUL 2023 — FEB 2024</span><h3>Resident Operation Manager</h3><h4>WAVZ — Citizen Card Project</h4><ul><li>Managed 73 professionals, including 6 supervisors.</li><li>Coordinated daily operations and service delivery.</li><li>Managed workforce planning, performance and operational continuity.</li></ul></article>
-    <article class="card"><span>JUN 2022 — JUL 2023</span><h3>Security Operations Engineer</h3><h4>WAVZ</h4><ul><li>Security event monitoring and analysis.</li><li>Incident investigation and threat detection support.</li><li>Enterprise infrastructure and security operations.</li></ul></article>
-    <article class="card"><span>JAN 2021 — JUN 2022</span><h3>Network & Security Engineer</h3><h4>Albargasy Group</h4><ul><li>Sophos XG, Aruba, AlienVault OSSIM and Kaspersky.</li><li>VPN connectivity and enterprise infrastructure security.</li></ul></article>
-    <article class="card"><span>JUL 2019 — JAN 2021</span><h3>Network Engineer</h3><h4>Albargasy Group</h4><ul><li>Cisco switching, DrayTek routing and Hyper-V environments.</li><li>Enterprise LAN/WAN connectivity.</li></ul></article>
-  </div>
-</section>
-
-<section id="leadership" class="section dark-section">
-  <div class="section-head"><p class="eyebrow">04 / LEADERSHIP</p><h2>People, process, performance.</h2></div>
-  <div class="lead-grid">
-    <div class="metric"><strong>60</strong><span>Current professionals under project responsibility</span></div>
-    <div class="metric"><strong>73</strong><span>Professionals managed in Citizen Card project</span></div>
-    <div class="metric"><strong>6</strong><span>Supervisors led in Citizen Card project</span></div>
-    <div class="metric"><strong>24/7</strong><span>Multi-shift operational environment</span></div>
-  </div>
-  <div class="chips"><span>Workforce Planning</span><span>Shift Management</span><span>KPI Management</span><span>Attendance</span><span>SLA Management</span><span>Executive Reporting</span><span>Incident Coordination</span><span>Continuous Improvement</span></div>
-</section>
-
-<section id="skills" class="section">
-  <div class="section-head"><p class="eyebrow">05 / SKILLS</p><h2>Technical breadth with operational focus.</h2></div>
+<!-- SKILLS -->
+<section id="skills" class="section wrap">
+  <header class="sec-head">
+    <p class="kicker">03 — <span class="en">Skills</span><span class="ar">المهارات</span></p>
+    <h2><span class="en">Technical breadth with operational focus.</span><span class="ar">اتساع تقني بتركيز تشغيلي.</span></h2>
+  </header>
   <div class="skill-grid">
-    <div class="skill"><div class="skill-top"><b>OPS</b><h3>Operations</h3></div>
-      <div class="skill-tags"><span>24/7 Operations</span><span>Service Delivery</span><span>Workforce Planning</span><span>Shift Management</span><span>KPI / SLA</span><span>Business Continuity</span></div>
-      <p class="applied">Applied in: National Post Office · Citizen Card</p></div>
-    <div class="skill hl"><div class="skill-top"><b>SEC</b><h3>Cyber Security</h3></div>
-      <div class="skill-tags"><span>Security Operations</span><span>Incident Response</span><span>SIEM</span><span>Threat Detection</span><span>Endpoint Security</span><span>Security Monitoring</span></div>
-      <p class="applied">Applied in: WAVZ Security Operations · DEPI Incident Response Analyst</p></div>
-    <div class="skill"><div class="skill-top"><b>NET</b><h3>Networking</h3></div>
-      <div class="skill-tags"><span>Fortinet</span><span>Sophos XG</span><span>Cisco</span><span>Aruba</span><span>DrayTek</span><span>Routing & Switching</span><span>VPN</span><span>SD-WAN</span><span>VLAN</span></div>
-      <p class="applied">Applied in: Albargasy Group</p></div>
-    <div class="skill"><div class="skill-top"><b>INF</b><h3>Infrastructure</h3></div>
-      <div class="skill-tags"><span>Windows Server</span><span>Active Directory</span><span>Hyper-V</span><span>VMware</span><span>DNS</span><span>DHCP</span></div>
-      <p class="applied">Applied in: Albargasy infrastructure modernization</p></div>
-    <div class="skill"><div class="skill-top"><b>MON</b><h3>Monitoring & Security Tools</h3></div>
-      <div class="skill-tags"><span>Nexthink</span><span>BMC TrueSight</span><span>ITSM Platforms</span><span>AlienVault OSSIM</span><span>Kaspersky</span></div>
-      <p class="applied">Applied in: WAVZ operations · Albargasy Group</p></div>
-    <div class="skill"><div class="skill-top"><b>CLD</b><h3>Cloud</h3></div>
-      <div class="skill-tags"><span>Microsoft Azure</span><span>Azure Security</span><span>AWS Cloud Security <em>in progress</em></span></div>
-      <p class="applied">Backed by: AZ-500 · AZ-900 · DEPI AWS track</p></div>
+    <article class="skill">
+      <h3><span class="en">Operations</span><span class="ar">العمليات</span></h3>
+      <ul class="tags"><li>24/7 Operations</li><li>Service Delivery</li><li>Workforce Planning</li><li>Shift Management</li><li>KPI / SLA</li><li>Business Continuity</li></ul>
+      <p class="applied"><span class="en">Applied in: National Post Office · Citizen Card</span><span class="ar">طُبّقت في: البريد الوطني · بطاقة المواطن</span></p>
+    </article>
+    <article class="skill hl">
+      <h3><span class="en">Cyber Security</span><span class="ar">الأمن السيبراني</span></h3>
+      <ul class="tags"><li>Security Operations</li><li>Incident Response</li><li>SIEM</li><li>Threat Detection</li><li>Endpoint Security</li><li>Security Monitoring</li></ul>
+      <p class="applied"><span class="en">Applied in: WAVZ Security Operations · DEPI Incident Response Analyst</span><span class="ar">طُبّقت في: عمليات الأمن في WAVZ · DEPI محلل الاستجابة للحوادث</span></p>
+    </article>
+    <article class="skill">
+      <h3><span class="en">Networking</span><span class="ar">الشبكات</span></h3>
+      <ul class="tags"><li>Fortinet</li><li>Sophos XG</li><li>Cisco</li><li>Aruba</li><li>DrayTek</li><li>Routing &amp; Switching</li><li>VPN</li><li>SD-WAN</li><li>VLAN</li></ul>
+      <p class="applied"><span class="en">Applied in: Albargasy Group</span><span class="ar">طُبّقت في: مجموعة Albargasy</span></p>
+    </article>
+    <article class="skill">
+      <h3><span class="en">Infrastructure</span><span class="ar">البنية التحتية</span></h3>
+      <ul class="tags"><li>Windows Server</li><li>Active Directory</li><li>Hyper-V</li><li>VMware</li><li>DNS</li><li>DHCP</li></ul>
+      <p class="applied"><span class="en">Applied in: Albargasy infrastructure modernization</span><span class="ar">طُبّقت في: تحديث البنية التحتية بمجموعة Albargasy</span></p>
+    </article>
+    <article class="skill">
+      <h3><span class="en">Monitoring &amp; Security Tools</span><span class="ar">أدوات المراقبة والأمن</span></h3>
+      <ul class="tags"><li>Nexthink</li><li>BMC TrueSight</li><li>ITSM Platforms</li><li>AlienVault OSSIM</li><li>Kaspersky</li></ul>
+      <p class="applied"><span class="en">Applied in: WAVZ operations · Albargasy Group</span><span class="ar">طُبّقت في: عمليات WAVZ · مجموعة Albargasy</span></p>
+    </article>
+    <article class="skill">
+      <h3><span class="en">Cloud</span><span class="ar">السحابة</span></h3>
+      <ul class="tags"><li>Microsoft Azure</li><li>Azure Security</li><li>AWS Cloud Security <em class="en">in progress</em><em class="ar">قيد الدراسة</em></li></ul>
+      <p class="applied"><span class="en">Backed by: AZ-500 · AZ-900 · DEPI AWS track</span><span class="ar">مدعومة بـ: AZ-500 · AZ-900 · مسار DEPI AWS</span></p>
+    </article>
   </div>
 </section>
 
-<section id="certifications" class="section dark-section">
-  <div class="section-head"><p class="eyebrow">06 / CERTIFICATIONS</p><h2>Professional credentials.</h2></div>
-  <article class="cert-feature">
-    <a class="cert-img" href="DEPI_Incident_Response_Certificate.pdf" target="_blank" rel="noopener"><img src="depi-certificate.jpg" alt="DEPI Certificate of Achievement — Cyber Security Incident Response Analyst, awarded to Ahmed Ali Ali" loading="lazy"></a>
-    <div class="cert-feature-body">
-      <div class="badge-done">✓ COMPLETED · LATEST</div>
-      <small>DEPI · DIGITAL EGYPT PIONEERS PROGRAM</small>
-      <h3>Cyber Security Incident Response Analyst</h3>
-      <p>Certificate of Achievement for completing and achieving the core learning outcomes of the Digital Egypt Pioneers Program, sponsored by the Ministry of Communications and Information Technology (MCIT), Egypt.</p>
-      <div class="cert-meta"><span>June — December 2025</span><span>MCIT Egypt</span></div>
-      <a class="btn ghost" href="DEPI_Incident_Response_Certificate.pdf" target="_blank" rel="noopener">View Certificate</a>
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section band">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">04 — <span class="en">Certifications</span><span class="ar">الشهادات</span></p>
+      <h2><span class="en">Professional credentials.</span><span class="ar">الشهادات المهنية.</span></h2>
+    </header>
+
+    <article class="cert-feature">
+      <a class="cert-img" href="DEPI_Incident_Response_Certificate.pdf" target="_blank" rel="noopener"><img src="depi-certificate.jpg" alt="DEPI Certificate of Achievement — Cyber Security Incident Response Analyst, awarded to Ahmed Ali Ali" width="900" height="507"></a>
+      <div class="cert-body">
+        <p class="badge"><span class="en">Completed · Latest</span><span class="ar">مكتملة · الأحدث</span></p>
+        <small><span class="en">DEPI · Digital Egypt Pioneers Program</span><span class="ar">DEPI · مبادرة رواد مصر الرقمية</span></small>
+        <h3>Cyber Security Incident Response Analyst</h3>
+        <p><span class="en">Certificate of Achievement for completing and achieving the core learning outcomes of the Digital Egypt Pioneers Program, sponsored by the Ministry of Communications and Information Technology (MCIT), Egypt.</span><span class="ar">شهادة إتمام لاستكمال وتحقيق مخرجات التعلّم الأساسية في مبادرة رواد مصر الرقمية، برعاية وزارة الاتصالات وتكنولوجيا المعلومات المصرية.</span></p>
+        <p class="meta"><span><span class="en">June — December 2025</span><span class="ar">يونيو — ديسمبر 2025</span></span><span>MCIT Egypt</span></p>
+        <a class="btn line" href="DEPI_Incident_Response_Certificate.pdf" target="_blank" rel="noopener"><span class="en">View certificate</span><span class="ar">عرض الشهادة</span></a>
+      </div>
+    </article>
+
+    <div class="cert-grid">
+      <div class="cert"><small>Microsoft</small><h3>AZ-500</h3><p><span class="en">Azure Security Engineer Associate · 2021</span><span class="ar">Azure Security Engineer Associate · 2021</span></p></div>
+      <div class="cert"><small>Microsoft</small><h3>AZ-900</h3><p><span class="en">Azure Fundamentals · 2022</span><span class="ar">Azure Fundamentals · 2022</span></p></div>
+      <div class="cert"><small>Fortinet</small><h3>NSE 4</h3><p>FortiGate 7.0 Administrator</p></div>
+      <div class="cert"><small>Fortinet</small><h3>NSE 7</h3><p>SD-WAN 7.0 Architect</p></div>
+      <div class="cert"><small>Cisco</small><h3>CCNA CyberOps</h3><p><span class="en">Networking &amp; security operations</span><span class="ar">الشبكات والعمليات الأمنية</span></p></div>
+      <div class="cert"><small>Cisco</small><h3><span class="en">Security Badges</span><span class="ar">شارات أمنية</span></h3><p>Networking Basics · Devices &amp; Initial Configuration · Endpoint Security · Ethical Hacker</p></div>
+      <div class="cert"><small>NTI</small><h3><span class="en">Cyber Security Diploma</span><span class="ar">دبلومة الأمن السيبراني</span></h3><p><span class="en">May 2019</span><span class="ar">مايو 2019</span></p></div>
+      <div class="cert"><small>DEPI</small><h3>AWS Cloud Security</h3><p><span class="en">In progress · 2026</span><span class="ar">قيد الدراسة · 2026</span></p></div>
+      <div class="cert"><small><span class="en">Other</span><span class="ar">أخرى</span></small><h3>Security+ · ITIL</h3><p><span class="en">Professional certifications</span><span class="ar">شهادات مهنية</span></p></div>
     </div>
-  </article>
-  <div class="cert-grid">
-    <div class="cert"><small>MICROSOFT</small><h3>AZ-500</h3><p>Azure Security Engineer Associate · 2021</p></div>
-    <div class="cert"><small>MICROSOFT</small><h3>AZ-900</h3><p>Azure Fundamentals · 2022</p></div>
-    <div class="cert"><small>FORTINET</small><h3>NSE 4</h3><p>FortiGate 7.0 Administrator</p></div>
-    <div class="cert"><small>FORTINET</small><h3>NSE 7</h3><p>SD-WAN 7.0 Architect</p></div>
-    <div class="cert"><small>CISCO</small><h3>CCNA CyberOps</h3><p>Networking & security operations</p></div>
-    <div class="cert"><small>CISCO</small><h3>Security Badges</h3><p>Networking Basics · Devices & Initial Configuration · Endpoint Security · Ethical Hacker</p></div>
-    <div class="cert"><small>NTI</small><h3>Cyber Security Diploma</h3><p>May 2019</p></div>
-    <div class="cert"><small>DEPI</small><h3>AWS Cloud Security</h3><p>In Progress · 2026</p></div>
-    <div class="cert"><small>OTHER</small><h3>Security+ · ITIL</h3><p>Professional certifications</p></div>
   </div>
 </section>
 
-<section id="projects" class="section">
-  <div class="section-head"><p class="eyebrow">07 / PROJECTS</p><h2>Selected enterprise work.</h2></div>
-  <div class="projects">
-    <article class="project"><span>01</span><h3>National Post Office</h3><p>Operation Center leadership, workforce coordination, KPI/SLA management, scheduling, attendance and service continuity.</p><div class="tags">Operations · Leadership · 60 Professionals · 24/7</div></article>
-    <article class="project"><span>02</span><h3>Citizen Card Project</h3><p>Resident Operation Manager responsible for day-to-day operations and a 73-person workforce, including 6 supervisors.</p><div class="tags">Operations · Service Delivery · 73 Professionals</div></article>
-    <article class="project"><span>03</span><h3>Albargasy Group — Infrastructure Modernization</h3><p>Enterprise infrastructure upgrade including physical-to-Hyper-V migration, VMware, Kaspersky, new domain, AlienVault and switching upgrades.</p><div class="tags">Hyper-V · VMware · Kaspersky · AlienVault · Active Directory · Switching</div></article>
-    <article class="project"><span>04</span><h3>Option Travel</h3><p>Network/security implementation project.</p><div class="tags">Network Security · Infrastructure</div></article>
-    <article class="project"><span>05</span><h3>Aboelwafaa</h3><p>Network/security project included in the professional portfolio.</p><div class="tags">Network Security · Operations</div></article>
-  </div>
-</section>
+<!-- PROJECTS (incl. case study) -->
+<section id="projects" class="section wrap">
+  <header class="sec-head">
+    <p class="kicker">05 — <span class="en">Projects</span><span class="ar">المشاريع</span></p>
+    <h2><span class="en">Selected enterprise work.</span><span class="ar">أعمال مؤسسية مختارة.</span></h2>
+  </header>
 
-<section class="section case-section">
-  <div class="section-head"><p class="eyebrow">FEATURED CASE STUDY</p><h2>Infrastructure modernization at Albargasy Group.</h2></div>
-  <div class="case-grid">
+  <article class="case">
     <div class="case-main">
-      <div class="case-label">ENTERPRISE INFRASTRUCTURE TRANSFORMATION</div>
-      <h3>Modernize. Secure. Standardize.</h3>
-      <p>Participated in an enterprise infrastructure upgrade covering virtualization, endpoint security, domain services, security monitoring and switching infrastructure.</p>
-      <div class="case-tags"><span>Hyper-V</span><span>VMware</span><span>Kaspersky</span><span>AlienVault</span><span>Active Directory</span><span>Switching</span></div>
+      <p class="case-label"><span class="en">Featured case study · Enterprise infrastructure transformation</span><span class="ar">دراسة حالة مميزة · تحويل البنية التحتية المؤسسية</span></p>
+      <h3><span class="en">Infrastructure modernization at Albargasy Group</span><span class="ar">تحديث البنية التحتية في مجموعة Albargasy</span></h3>
+      <p class="case-tag"><span class="en">Modernize. Secure. Standardize.</span><span class="ar">تحديث. تأمين. توحيد.</span></p>
+      <p><span class="en">Participated in an enterprise infrastructure upgrade covering virtualization, endpoint security, domain services, security monitoring and switching infrastructure — including physical-to-Hyper-V migration, VMware, Kaspersky, a new domain, AlienVault and switching upgrades.</span><span class="ar">المشاركة في تحديث البنية التحتية للمؤسسة، شاملًا الـ virtualization، وحماية الأجهزة الطرفية، وخدمات الدومين، والمراقبة الأمنية، وبنية السويتشات — من ضمنها نقل السيرفرات الفعلية إلى Hyper-V، وVMware، وKaspersky، ودومين جديد، وAlienVault، وتحديث السويتشات.</span></p>
+      <ul class="tags"><li>Hyper-V</li><li>VMware</li><li>Kaspersky</li><li>AlienVault</li><li>Active Directory</li><li>Switching</li></ul>
     </div>
-    <div class="case-list">
-      <div><b>01</b><span>Physical server virtualization</span></div>
-      <div><b>02</b><span>New enterprise domain</span></div>
-      <div><b>03</b><span>Security monitoring deployment</span></div>
-      <div><b>04</b><span>Switching infrastructure upgrade</span></div>
-    </div>
+    <ol class="case-steps">
+      <li><span class="en">Physical server virtualization</span><span class="ar">تحويل السيرفرات الفعلية إلى افتراضية</span></li>
+      <li><span class="en">New enterprise domain</span><span class="ar">دومين مؤسسي جديد</span></li>
+      <li><span class="en">Security monitoring deployment</span><span class="ar">نشر المراقبة الأمنية</span></li>
+      <li><span class="en">Switching infrastructure upgrade</span><span class="ar">تحديث بنية السويتشات</span></li>
+    </ol>
+  </article>
+
+  <div class="project-grid">
+    <article class="project">
+      <span class="num">01</span>
+      <h3><span class="en">National Post Office</span><span class="ar">البريد الوطني</span></h3>
+      <p><span class="en">Operation Center leadership, workforce coordination, KPI/SLA management, scheduling, attendance and service continuity.</span><span class="ar">قيادة مركز العمليات، وتنسيق فريق العمل، وإدارة KPI/SLA، والجداول، والحضور، واستمرارية الخدمة.</span></p>
+      <p class="ptags">Operations · Leadership · 60 · 24/7</p>
+    </article>
+    <article class="project">
+      <span class="num">02</span>
+      <h3><span class="en">Citizen Card Project</span><span class="ar">مشروع بطاقة المواطن</span></h3>
+      <p><span class="en">Resident Operation Manager responsible for day-to-day operations and a 73-person workforce, including 6 supervisors.</span><span class="ar">مدير عمليات مقيم مسؤول عن التشغيل اليومي وفريق من 73 فردًا، منهم 6 مشرفين.</span></p>
+      <p class="ptags">Operations · Service Delivery · 73</p>
+    </article>
+    <article class="project">
+      <span class="num">03</span>
+      <h3>Option Travel</h3>
+      <p><span class="en">Network/security implementation project.</span><span class="ar">مشروع تنفيذ شبكات وأمن.</span></p>
+      <p class="ptags">Network Security · Infrastructure</p>
+    </article>
+    <article class="project">
+      <span class="num">04</span>
+      <h3>Aboelwafaa</h3>
+      <p><span class="en">Network/security project included in the professional portfolio.</span><span class="ar">مشروع شبكات وأمن ضمن الأعمال المهنية.</span></p>
+      <p class="ptags">Network Security · Operations</p>
+    </article>
   </div>
 </section>
 
-<section id="contact" class="section contact">
-  <div>
-    <p class="eyebrow">08 / CONTACT</p>
-    <h2>Let's build secure, reliable operations.</h2>
-    <p>Available for leadership, operations, network security and cybersecurity opportunities.</p>
-  </div>
-  <div class="contact-box">
-    <a href="mailto:ahmad.aly890@outlook.com">ahmad.aly890@outlook.com</a>
-    <a href="tel:+201064171888">+20 106 417 1888</a>
-    <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
-    <a href="https://github.com/ahmedali890" target="_blank" rel="noreferrer">GitHub</a>
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="kicker">06 — <span class="en">Contact</span><span class="ar">تواصل</span></p>
+      <h2><span class="en">Let's build secure, reliable operations.</span><span class="ar">لنبنِ عمليات آمنة ويُعتمد عليها.</span></h2>
+      <p><span class="en">Available for leadership, operations, network security and cybersecurity opportunities.</span><span class="ar">متاح لفرص القيادة، والعمليات، وأمن الشبكات، والأمن السيبراني.</span></p>
+    </div>
+    <ul class="contact-list">
+      <li><small><span class="en">Email</span><span class="ar">البريد</span></small><a href="mailto:ahmad.aly890@outlook.com">ahmad.aly890@outlook.com</a></li>
+      <li><small><span class="en">Phone</span><span class="ar">الهاتف</span></small><a href="tel:+201064171888" dir="ltr">+20 106 417 1888</a></li>
+      <li><small>LinkedIn</small><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+      <li><small>GitHub</small><a href="https://github.com/ahmedali890" target="_blank" rel="noreferrer">github.com/ahmedali890</a></li>
+    </ul>
   </div>
 </section>
 </main>
 
-<footer><span>© <span id="year"></span> Ahmed Ali</span><span>Operation Center Supervisor · Security Operations Leader</span></footer>
+<footer class="wrap foot">
+  <span>© <span id="year"></span> <span class="en">Ahmed Ali</span><span class="ar">أحمد علي</span></span>
+  <span><span class="en">Operation Center Supervisor · Security Operations Leader</span><span class="ar">مشرف مركز العمليات · قائد عمليات أمنية</span></span>
+</footer>
 <script src="main.js"></script>
 </body>
 </html>
