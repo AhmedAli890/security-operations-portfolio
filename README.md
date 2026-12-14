@@ -11,6 +11,14 @@ Responsive executive portfolio focused on operations leadership, cybersecurity, 
 - Updated project presentation
 - Current CV included as `Ahmed_Ali_CV.pdf`
 
+## Version 4 — Executive redesign
+- Light executive theme: off-white background, navy ink, terracotta accent, Fraunces serif headings + Inter body
+- Bilingual EN / AR with full RTL layout (IBM Plex Sans Arabic); toggle in the nav, choice remembered, `?lang=ar` supported
+- Experience & Leadership merged into one section (sticky leadership panel + role timeline)
+- Projects & featured case study merged into one section
+- Hero profile card with current role and latest certification
+- Accessibility: skip link, focus styles, reduced-motion support
+
 ## Version 3
 - Added DEPI Cyber Security Incident Response Analyst certificate (Jun–Dec 2025) as a featured credential with preview image and PDF
 - Skills redesigned as tagged cards linked to where each skill was applied
