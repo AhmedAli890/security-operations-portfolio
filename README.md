@@ -9,7 +9,15 @@ Responsive executive portfolio focused on operations leadership, cybersecurity, 
 - Featured Albargasy infrastructure case study
 - Responsive mobile navigation
 - Updated project presentation
-- Current CV included under `cv/Ahmed_Ali_CV.pdf`
+- Current CV included as `Ahmed_Ali_CV.pdf`
+
+## Version 3
+- Added DEPI Cyber Security Incident Response Analyst certificate (Jun–Dec 2025) as a featured credential with preview image and PDF
+- Skills redesigned as tagged cards linked to where each skill was applied
+- Added tools from experience to skills (Sophos XG, Aruba, DrayTek, AlienVault OSSIM, Kaspersky)
+- Career timeline certification milestone, Incident Response in capability strip
+- Reveal-on-scroll animations (respects reduced-motion), Open Graph meta, favicon
+- Fixed GitHub contact link
 
 ### Run
 Open `index.html` or serve the folder with a static web server.

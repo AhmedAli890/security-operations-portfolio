@@ -26,3 +26,12 @@ if (toggle && nav) {
     toggle.setAttribute('aria-expanded', 'false');
   }));
 }
+
+// Reveal-on-scroll (falls back to visible if unsupported)
+const revealTargets = document.querySelectorAll('.section-head, .timeline article, .card, .metric, .skill, .cert-feature, .cert, .project, .case-grid');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const ro = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealTargets.forEach(el => { el.classList.add('reveal'); ro.observe(el); });
+}
