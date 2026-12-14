@@ -1,0 +1,17 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ahmed Ali logo">
+  <defs>
+    <linearGradient id="lg-cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b98f"/><stop offset=".55" stop-color="#c4602f"/><stop offset="1" stop-color="#8f3f1c"/></linearGradient>
+    <linearGradient id="lg-nv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3557"/><stop offset="1" stop-color="#0b1728"/></linearGradient>
+    <linearGradient id="lg-scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd3cf" stop-opacity="0"/><stop offset=".5" stop-color="#5fd3cf" stop-opacity=".55"/><stop offset="1" stop-color="#5fd3cf" stop-opacity="0"/></linearGradient>
+    <clipPath id="lg-clip"><path d="M32 4.5 55.5 13.2V31c0 14.6-10.2 24.1-23.5 28.5C18.7 55.1 8.5 45.6 8.5 31V13.2Z"/></clipPath>
+  </defs>
+  <path class="lm-shield" d="M32 4.5 55.5 13.2V31c0 14.6-10.2 24.1-23.5 28.5C18.7 55.1 8.5 45.6 8.5 31V13.2Z" fill="url(#lg-nv)"/>
+  <path class="lm-rim" d="M32 4.5 55.5 13.2V31c0 14.6-10.2 24.1-23.5 28.5C18.7 55.1 8.5 45.6 8.5 31V13.2Z" fill="none" stroke="url(#lg-cu)" stroke-width="2.2" stroke-linejoin="round" pathLength="100"/>
+  <g clip-path="url(#lg-clip)"></g>
+  <path class="lm-a" d="M20.5 46.5 32 18.5l11.5 28" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+  <path class="lm-bar" d="M24.6 37h14.8" stroke="#5fd3cf" stroke-width="2" stroke-linecap="round" pathLength="100"/>
+  <circle class="lm-node n1" cx="24.6" cy="37" r="2.3" fill="#5fd3cf"/>
+  <circle class="lm-node n2" cx="32" cy="37" r="2.3" fill="#5fd3cf"/>
+  <circle class="lm-node n3" cx="39.4" cy="37" r="2.3" fill="#5fd3cf"/>
+  <circle class="lm-beacon" cx="32" cy="18.5" r="3.4" fill="url(#lg-cu)"/>
+</svg>

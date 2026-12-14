@@ -64,7 +64,7 @@ const onProgress = () => {
   const h = document.documentElement.scrollHeight - innerHeight;
   const p = h > 0 ? Math.min(1, scrollY / h) : 0;
   if (bar) bar.style.setProperty('--p', p.toFixed(4));
-  if (toTop) toTop.classList.toggle('show', scrollY > innerHeight * 0.8);
+  if (toTop) { toTop.classList.toggle('show', scrollY > innerHeight * 0.8); toTop.style.setProperty('--p', p.toFixed(4)); }
 };
 onProgress(); addEventListener('scroll', onProgress, { passive: true });
 
@@ -84,4 +84,61 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     });
   }, { threshold: 0.6 });
   counters.forEach(c => co.observe(c));
+}
+
+// ===== V8: playful motion =====
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+// stagger indexes for tags/chips and shift cells
+document.querySelectorAll('.tags, .chips').forEach(list => [...list.children].forEach((li, i) => li.style.setProperty('--i', i)));
+document.querySelectorAll('.mk-row em').forEach((em, i) => em.style.setProperty('--d', (i * 7) % 15));
+
+// rotating focus word (EN / AR)
+const rot = document.querySelector('.rot-word');
+if (rot) {
+  let idx = 0;
+  const words = () => (rot.dataset[root.lang === 'ar' ? 'ar' : 'en'] || '').split('|');
+  const show = (animate) => {
+    const w = words(); idx = idx % w.length;
+    if (!animate || reduceMotion) { rot.textContent = w[idx]; return; }
+    rot.classList.add('out');
+    setTimeout(() => { rot.textContent = w[idx]; rot.classList.remove('out'); rot.classList.remove('in'); void rot.offsetWidth; rot.classList.add('in'); }, 280);
+  };
+  show(false);
+  if (!reduceMotion) setInterval(() => { idx++; show(true); }, 2600);
+  document.querySelector('.lang-toggle')?.addEventListener('click', () => show(false));
+}
+
+// hero spotlight + profile card tilt (desktop pointers only)
+if (finePointer && !reduceMotion) {
+  const hero = document.querySelector('.hero');
+  hero?.addEventListener('pointermove', e => {
+    const r = hero.getBoundingClientRect();
+    hero.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    hero.classList.add('lit');
+  });
+  hero?.addEventListener('pointerleave', () => hero.classList.remove('lit'));
+
+  const card = document.querySelector('.profile-card');
+  card?.addEventListener('pointermove', e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    card.classList.add('tilting');
+    card.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`;
+  });
+  card?.addEventListener('pointerleave', () => { card.classList.remove('tilting'); card.style.transform = ''; });
+}
+
+// live KPI tiles in the portal mockup
+if (!reduceMotion) {
+  const tiles = [...document.querySelectorAll('.mk-kpis strong')];
+  const ranges = [[39, 45], [3, 7], [14, 21], null];
+  setInterval(() => {
+    const k = Math.floor(Math.random() * 3), el = tiles[k], [a, b] = ranges[k] || [];
+    if (!el || a === undefined) return;
+    el.textContent = a + Math.floor(Math.random() * (b - a + 1));
+    el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+  }, 2400);
 }
