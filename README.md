@@ -11,6 +11,13 @@ Responsive executive portfolio focused on operations leadership, cybersecurity, 
 - Updated project presentation
 - Current CV included as `Ahmed_Ali_CV.pdf`
 
+## Version 5 — Career focus
+- New "Tools I Built" section (Workforce & Shift Operations Portal, HR Management System, NetGuard) with illustrative mockups
+- New 2-page ATS-friendly CV (`Ahmed_Ali_CV.pdf`)
+- Projects filled in (Aboelwafa FortiGate deployment, Option Travel, SC-Zone Port Said)
+- Certifications expanded with verifiable links (Credly badges, CNSS, Cisco NetAcad CyberOps course)
+- SEO / Open Graph / JSON-LD aimed at SOC & security operations leadership roles; LinkedIn linked
+
 ## Version 4 — Executive redesign
 - Light executive theme: off-white background, navy ink, terracotta accent, Fraunces serif headings + Inter body
 - Bilingual EN / AR with full RTL layout (IBM Plex Sans Arabic); toggle in the nav, choice remembered, `?lang=ar` supported
