@@ -1,4 +1,4 @@
-# Ahmed Ali — Executive Portfolio
+# Ahmad Aly — Executive Portfolio
 
 ## Version 2
 Responsive executive portfolio focused on operations leadership, cybersecurity, networking and enterprise infrastructure.

@@ -3,7 +3,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // ---- Language (EN / AR) ----
 const root = document.documentElement;
 const TITLES = {
-  en: 'Ahmed Ali | Operation Center Supervisor',
+  en: 'Ahmad Aly | Operation Center Supervisor',
   ar: 'أحمد علي | مشرف مركز العمليات'
 };
 function setLang(lang, persist) {
