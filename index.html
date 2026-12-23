@@ -367,30 +367,30 @@
     </div>
   </article>
 
-  <article class="tool">
-    <div class="tool-shot" aria-hidden="true">
-      <div class="mock mock-ng">
-        <div class="ng-top"><b>NetGuard</b><span>● Monitoring</span></div>
-        <div class="ng-chart"><i style="height:30%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:48%"></i><i style="height:85%"></i><i style="height:62%"></i><i style="height:38%"></i><i style="height:58%"></i><i style="height:74%"></i><i style="height:45%"></i><i style="height:66%"></i></div>
-        <div class="ng-dev"><span>Laptop</span><div><i style="width:62%"></i></div><em>18.4 GB</em></div>
-        <div class="ng-dev"><span>Phone 1</span><div><i class="w" style="width:88%"></i></div><em>1.8 / 2 GB</em></div>
-        <div class="ng-dev"><span>Phone 2</span><div><i style="width:35%"></i></div><em>0.7 / 2 GB</em></div>
-        <div class="ng-dev"><span>Unknown device</span><div><i class="b" style="width:100%"></i></div><em>Blocked</em></div>
+  <article class="tool ng">
+    <div class="tool-shot">
+      <a class="shot-main" href="img/netguard/status.jpg" target="_blank" rel="noopener"><img src="img/netguard/status.jpg" alt="DRT NetGuard status dashboard: system information, internet package usage, security rating 83/100, Cisco switch ports and network topology" loading="lazy" width="1600" height="758"></a>
+      <div class="shot-strip">
+        <a href="img/netguard/security-rating.jpg" target="_blank" rel="noopener"><img src="img/netguard/security-rating.jpg" alt="Security rating checks" loading="lazy" width="1600" height="733"><span class="en">Security rating</span><span class="ar">تقييم الأمان</span></a>
+        <a href="img/netguard/group-policies.jpg" target="_blank" rel="noopener"><img src="img/netguard/group-policies.jpg" alt="Group policies: Kids, Adults, Guests, Smart devices, Work, Home only" loading="lazy" width="1600" height="400"><span class="en">Group policies</span><span class="ar">سياسات المجموعات</span></a>
+        <a href="img/netguard/usage-reports.jpg" target="_blank" rel="noopener"><img src="img/netguard/usage-reports.jpg" alt="Usage reports by app with Excel and CSV export" loading="lazy" width="1600" height="883"><span class="en">Usage reports</span><span class="ar">تقارير الاستهلاك</span></a>
+        <a href="img/netguard/integrations.jpg" target="_blank" rel="noopener"><img src="img/netguard/integrations.jpg" alt="Integrations: Cisco switch, AdGuard, SPAN capture, Telegram, GitHub, Ollama, threat watch, laptop security" loading="lazy" width="1600" height="760"><span class="en">Integrations</span><span class="ar">التكاملات</span></a>
       </div>
-      <p class="mock-note"><span class="en">Illustration · sample data</span><span class="ar">رسم توضيحي · بيانات افتراضية</span></p>
+      <p class="mock-note"><span class="en">Real screenshots · v9.1.0 · personal details hidden</span><span class="ar">صور حقيقية · الإصدار 9.1.0 · مع إخفاء البيانات الشخصية</span></p>
     </div>
     <div class="tool-body">
-      <p class="tool-tag"><span class="en">Built · Personal home-lab project</span><span class="ar">من بنائي · مشروع معمل منزلي شخصي</span></p>
-      <h3>NetGuard</h3>
-      <p><span class="en">My home-lab project: I wanted to see and control everything on my home network without buying new hardware — so I built it on the equipment I already had.</span><span class="ar">مشروع معملي المنزلي: أردت أن أرى وأتحكم في كل ما يحدث على شبكة البيت دون شراء معدات جديدة — فبنيته على المعدات الموجودة لديّ.</span></p>
+      <p class="tool-tag"><span class="en">Built · Personal home-lab project · v9.1.0</span><span class="ar">من بنائي · مشروع معمل منزلي شخصي · الإصدار 9.1.0</span></p>
+      <h3>DRT NetGuard <small class="h-sub"><span class="en">— home security gateway</span><span class="ar">— بوابة أمان للمنزل</span></small></h3>
+      <p><span class="en">My home network needed a firewall, but I didn't want new hardware or to touch the router. So I turned what I already had — a Cisco switch and a laptop — into one, with a FortiGate-style console under my own brand.</span><span class="ar">كانت شبكة البيت تحتاج جدار حماية، لكني لم أرد شراء معدات جديدة أو تعديل الراوتر. فحوّلت ما لديّ بالفعل — سويتش Cisco ولابتوب — إلى جدار حماية، بواجهة على طريقة FortiGate وتحت علامتي الخاصة.</span></p>
       <ul class="feat">
-        <li><span class="en">Traffic visibility via port mirroring on a Cisco Catalyst 2960-L</span><span class="ar">رؤية الترافيك عن طريق port mirroring على Cisco Catalyst 2960-L</span></li>
-        <li><span class="en">Per-device daily / monthly quotas with carry-over, and blocking from the switch</span><span class="ar">حصص يومية وشهرية لكل جهاز مع ترحيل المتبقي، وحجب الأجهزة من السويتش</span></li>
-        <li><span class="en">Security VM (VMware + Ubuntu) for always-on monitoring and protection rules</span><span class="ar">Security VM (VMware + Ubuntu) لمراقبة دائمة وقواعد حماية</span></li>
-        <li><span class="en">Push alerts to phones (ntfy), remote control via Telegram, auto-recovery after power loss</span><span class="ar">تنبيهات على الموبايل (ntfy)، وتحكم عن بُعد عبر Telegram، وعودة تلقائية بعد انقطاع الكهرباء</span></li>
-        <li><span class="en">Windows desktop app with tray icon, notifications and bilingual (AR/EN) UI</span><span class="ar">تطبيق Windows بأيقونة tray وإشعارات وواجهة عربي/إنجليزي</span></li>
+        <li><span class="en">The switch enforces the rules: devices over their limit or in their off-time get cut, and new devices wait for my approval.</span><span class="ar">السويتش هو من يطبّق القواعد: الجهاز الذي يتخطى حده أو في وقت إيقافه يُقطع، والأجهزة الجديدة تنتظر موافقتي.</span></li>
+        <li><span class="en">Group policies — Kids, Adults, Guests, Smart devices, Work, Home only — with access scope, quotas, bedtime and DNS filter per group.</span><span class="ar">سياسات مجموعات — أطفال، كبار، ضيوف، أجهزة ذكية، عمل، المنزل فقط — لكل منها نطاق وصول وحصة ووقت نوم وفلتر DNS.</span></li>
+        <li><span class="en">AdGuard DNS filtering with forced DNS on the switch, app blocking, and 376K+ threat-intel domains (URLhaus, ThreatFox, HaGeZi).</span><span class="ar">فلترة DNS عبر AdGuard مع إجبار DNS على السويتش، وحجب التطبيقات، وأكثر من 376 ألف نطاق من مصادر استخبارات التهديدات (URLhaus وThreatFox وHaGeZi).</span></li>
+        <li><span class="en">A security rating built from 16 checks: rogue DHCP, spoofing, unused switch ports, hidden devices that bypass the switch, backups and more.</span><span class="ar">تقييم أمان من 16 فحصًا: DHCP مزيّف، والانتحال، ومنافذ سويتش غير مستخدمة، وأجهزة مخفية تتجاوز السويتش، والنسخ الاحتياطي وغيرها.</span></li>
+        <li><span class="en">Live traffic, "who opens what" per device, usage reports by app with Excel/CSV export, and internet-package tracking.</span><span class="ar">ترافيك لحظي، و"مين بيفتح إيه" لكل جهاز، وتقارير استهلاك حسب التطبيق مع تصدير Excel/CSV، ومتابعة باقة الإنترنت.</span></li>
+        <li><span class="en">Telegram alerts and control, nightly auto-updates from GitHub, and a local AI model (Ollama) built in.</span><span class="ar">تنبيهات وتحكم عبر Telegram، وتحديثات تلقائية ليلية من GitHub، ونموذج ذكاء اصطناعي محلي (Ollama) مدمج.</span></li>
       </ul>
-      <ul class="tags"><li>Cisco 2960-L</li><li>Port mirroring</li><li>VMware</li><li>Ubuntu</li><li>ntfy</li><li>Telegram</li><li>Windows</li></ul>
+      <ul class="tags"><li>Cisco 2960-L</li><li>SPAN capture</li><li>AdGuard Home</li><li>Threat intel</li><li>Group policies</li><li>Telegram</li><li>Ollama</li><li>GitHub auto-update</li></ul>
     </div>
   </article>
   </div>
@@ -436,8 +436,8 @@
     </article>
     <article class="skill wide">
       <h3><span class="en">Automation &amp; Internal Tools</span><span class="ar">الأتمتة والأدوات الداخلية</span></h3>
-      <ul class="tags"><li>Web portals</li><li>Role-based access</li><li>Attendance &amp; HR systems</li><li>Monitoring integrations</li><li>Dashboards &amp; reporting</li><li>Git / GitHub</li><li>Process automation</li></ul>
-      <p class="applied"><span class="en">Applied in: Workforce &amp; Shift Operations Portal · HR Management System · NetGuard</span><span class="ar">طُبّقت في: بوابة القوى العاملة والورديات · نظام الموارد البشرية · NetGuard</span></p>
+      <ul class="tags"><li>Web portals</li><li>Role-based access</li><li>Attendance &amp; HR systems</li><li>Monitoring integrations</li><li>Dashboards &amp; reporting</li><li>Git / GitHub</li><li>Process automation</li><li>Firewall policy design</li><li>AdGuard Home</li><li>Threat-intel feeds</li></ul>
+      <p class="applied"><span class="en">Applied in: Workforce &amp; Shift Operations Portal · HR Management System · DRT NetGuard</span><span class="ar">طُبّقت في: بوابة القوى العاملة والورديات · نظام الموارد البشرية · DRT NetGuard</span></p>
     </article>
   </div>
   </div>
