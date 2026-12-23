@@ -560,7 +560,7 @@ html[lang=ar] .foot-tag{font-style:normal}
 .shot-main{display:block;border-radius:14px;overflow:hidden;border:1px solid #1f2a36;box-shadow:0 24px 60px rgba(14,28,48,.22);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
 .shot-main img,.shot-strip img{display:block;width:100%;height:auto}
 .shot-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
-.shot-strip a{display:flex;flex-direction:column;gap:6px;font-size:.74rem;color:var(--muted);font-weight:500}
+.shot-strip a{display:flex;flex-direction:column;gap:6px;font-size:.8rem;color:var(--muted);font-weight:500}
 .shot-strip img{aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:8px;border:1px solid #1f2a36;transition:transform .25s,box-shadow .25s}
 @media(hover:hover){.tool.ng:hover .shot-main{transform:translateY(-5px);box-shadow:0 32px 70px rgba(14,28,48,.28)}.shot-strip a:hover img{transform:translateY(-3px);box-shadow:0 10px 24px rgba(14,28,48,.2)}.shot-strip a:hover{color:var(--accent)}}
 .h-sub{display:block;font:500 .95rem var(--sans);color:var(--muted);margin-top:4px}
